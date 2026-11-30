@@ -1,0 +1,8 @@
+﻿segmento,clientes,pct_clientes,ventas,pct_ventas,recencia_promedio_dias,pedidos_promedio,gasto_promedio
+1. Campeones,1193,1.28,323359.69,2.45,91.0,2.15,271.05
+2. Leales,1596,1.71,401995.35,3.05,320.0,2.08,251.88
+3. Nuevos de alto valor,14395,15.46,3844212.03,29.16,94.0,1.0,267.05
+4. Nuevos,21653,23.26,1202462.74,9.12,92.0,1.0,55.53
+5. Alto valor en riesgo,13715,14.73,3791790.16,28.77,395.0,1.0,276.47
+6. Perdidos,22536,24.21,1256261.11,9.53,395.0,1.0,55.74
+7. Ocasionales,18016,19.35,2360946.05,17.91,222.0,1.0,131.05
