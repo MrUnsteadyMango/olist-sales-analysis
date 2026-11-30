@@ -55,10 +55,17 @@ def ejecutar(sql: str) -> pd.DataFrame:
 
 
 def pregunta(sql: str) -> str:
+    """Devuelve la pregunta completa del encabezado (aunque ocupe varias líneas)."""
+    partes, leyendo = [], False
     for linea in sql.splitlines():
         if linea.startswith("-- Pregunta"):
-            return linea.replace("-- Pregunta", "").strip()
-    return ""
+            partes.append(linea.replace("-- Pregunta", "").strip())
+            leyendo = True
+        elif leyendo and linea.startswith("--          "):
+            partes.append(linea[2:].strip())
+        elif leyendo:
+            break
+    return " ".join(partes)
 
 
 filtro = sys.argv[1] if len(sys.argv) > 1 else ""
